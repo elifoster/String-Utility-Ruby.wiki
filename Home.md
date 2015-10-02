@@ -12,6 +12,6 @@ Separates the string by another string. Useful for converting integers into huma
 ``` ruby
 require 'string-utility'
 using StringUtility
-puts "10000000000".separate_with(5, ",)(!@)$()@($)#")
+puts "10000000000".separate(5, ",)(!@)$()@($)#")
 #  => 1,00000,00000
 ```
