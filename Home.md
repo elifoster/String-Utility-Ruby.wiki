@@ -1,11 +1,4 @@
-Welcome to the String-Utility-Ruby wiki!
-
-# Constructor
-You must create an instance of StringUtility in order to work with the gem. It takes no arguments.
-
-``` ruby
-su = StringUtility.new
-```
+Welcome to the string-utility RubyGem wiki! You can find quick documentation here! How fun.
 
 # Methods
 ## separate_with
@@ -18,6 +11,6 @@ Separates the string by another string. Useful for converting integers into huma
 
 ### Example
 ``` ruby
-puts su.separate_with("10000000000", 5, ",)(!@)$()@($)#")
+puts StringUtility.separate_with("10000000000", 5, ",)(!@)$()@($)#")
 #  => 1,00000,00000
 ```
