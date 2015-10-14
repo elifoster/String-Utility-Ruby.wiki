@@ -31,3 +31,31 @@ string = int.to_s # The standard string
 sep = string.separate # The separated string
 sep_i = sep.to_i_separated # And back to the base int
 ```
+
+### underscorify
+Replaces all whitespace in the string with underscores.
+
+#### Arguments
+This method takes no arguments.
+
+#### Example
+``` ruby
+require 'string-utility'
+using StringUtility
+string = "This is a message" # The base string
+under = string.underscorify # The underscorified string: This_is_a_message
+```
+
+### spacify
+Replaces all underscores in the string with whitespace.
+
+#### Arguments
+This method takes no arguments.
+
+#### Example
+``` ruby
+require 'string-utility'
+using StringUtility
+string = 'This_is_a_message' # The base string
+spaces = string.spacify # The spacified string: This is a message
+```
