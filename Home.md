@@ -59,3 +59,9 @@ using StringUtility
 string = 'This_is_a_message' # The base string
 spaces = string.spacify # The spacified string: This is a message
 ```
+
+### random_color_three
+Gets a random three-digit hexidecimal web color.
+
+### random_color_six
+Gets a random six-digit hexidecimal web color.
